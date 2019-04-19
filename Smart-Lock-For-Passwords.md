@@ -49,3 +49,5 @@ smartLock.deleteCredentials(credential)
         // Do your stuff
     })
 ```
+***
+`this` represents the [LifecycleOwner](https://developer.android.com/reference/android/arch/lifecycle/LifecycleOwner)
