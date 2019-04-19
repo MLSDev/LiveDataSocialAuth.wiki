@@ -22,3 +22,5 @@ SocialAuthManager.signOut(this).observe(this, Observer { status ->
     }
 })
 ```
+***
+`this` represents the [LifecycleOwner](https://developer.android.com/reference/android/arch/lifecycle/LifecycleOwner)
