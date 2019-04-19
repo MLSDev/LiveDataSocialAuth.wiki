@@ -44,3 +44,5 @@ To get access to the `revokeAccess()` method you need to cast the `googleAuth` t
         }
     })
 ```
+***
+`this` represents the [LifecycleOwner](https://developer.android.com/reference/android/arch/lifecycle/LifecycleOwner)
