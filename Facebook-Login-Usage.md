@@ -35,7 +35,7 @@ facebookAuth.logOut()
 
 #### With the [SocialAuthManager](https://github.com/MLSDev/LiveDataSocialAuth/blob/master/library/src/main/java/com/mlsdev/livedatasocialauth/library/auth/SocialAuthManager.kt)
 ``` kotlin
-SocialAuthManager.signOut(this).observe(this, Observer {
+SocialAuthManager.signOut(this).observe(this, Observer { status ->
     if (it.success) {
         // The user has been signed out
     } else {
