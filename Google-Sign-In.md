@@ -31,3 +31,16 @@ googleAuth.logOut()
         }
     })
 ```
+
+### Revoke access
+To get access to the `revokeAccess()` method you need to cast the `googleAuth` to the [GoogleAuth](https://github.com/MLSDev/LiveDataSocialAuth/blob/master/library/src/main/java/com/mlsdev/livedatasocialauth/library/auth/GoogleAuth.kt) because of the `googleAuth` represents the abstraction layer class [SocialAuth](https://github.com/MLSDev/LiveDataSocialAuth/blob/master/library/src/main/java/com/mlsdev/livedatasocialauth/library/auth/SocialAuth.kt)
+``` kotlin
+(googleAuth as GoogleAuth).revokeAccess()
+    .observe(this, Observer { status -> 
+        if (status.success) {
+            // Do your stuff on success
+        } else {
+            // Do your stuff on error
+        }
+    })
+```
