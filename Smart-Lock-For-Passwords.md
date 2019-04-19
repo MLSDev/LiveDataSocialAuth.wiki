@@ -23,7 +23,7 @@ Save the user's [Credential](https://developers.google.com/android/reference/com
 ``` kotlin
 smartLock.saveCredentials(credential)
     .observe(this, Observer { status ->
-        // Do your staff
+        // Do your stuff
     })
 ```
 
@@ -46,6 +46,6 @@ Delete the user's [Credential](https://developers.google.com/android/reference/c
 ``` kotlin
 smartLock.deleteCredentials(credential)
     .observe(this, Observer { status ->
-        // Do your staff
+        // Do your stuff
     })
 ```
