@@ -1,4 +1,3 @@
-### Google Sign-In
 To do all needed stuff follow the oficial [Google documentation](https://developers.google.com/identity/sign-in/android/start-integrating)
 #### Key points
 - Genrate and add the `google-services.json` into the `/app` directory 
