@@ -16,3 +16,18 @@ GoogleAuth.Builder(this)
         }
     })
 ```
+Call the `enableSmartLock()` if you want to use [Smart Lock for Passwords on Android](https://developers.google.com/identity/smartlock-passwords/android/)
+
+### Sign Out
+Call the `signOut()` method in the [GoogleAuth](https://github.com/MLSDev/LiveDataSocialAuth/blob/master/library/src/main/java/com/mlsdev/livedatasocialauth/library/auth/GoogleAuth.kt) object. The observable value is [Status](https://github.com/MLSDev/LiveDataSocialAuth/blob/master/library/src/main/java/com/mlsdev/livedatasocialauth/library/common/Status.kt)
+``` kotlin
+googleAuth.logOut()
+    .observe(this, Observer { status ->
+        if (it.success) {
+            // The user has been signed out
+        } else {
+            // Show the [status.message] if needed
+            // Do your stuff on error 
+        }
+    })
+```
