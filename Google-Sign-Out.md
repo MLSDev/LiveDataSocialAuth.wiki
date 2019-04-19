@@ -1,7 +1,7 @@
 ### With the [GoogleAuth](https://github.com/MLSDev/LiveDataSocialAuth/blob/master/library/src/main/java/com/mlsdev/livedatasocialauth/library/auth/FacebookAuth.kt)
 Call the `signOut()` method in the [GoogleAuth](https://github.com/MLSDev/LiveDataSocialAuth/blob/master/library/src/main/java/com/mlsdev/livedatasocialauth/library/auth/GoogleAuth.kt) object. The observable value is [Status](https://github.com/MLSDev/LiveDataSocialAuth/blob/master/library/src/main/java/com/mlsdev/livedatasocialauth/library/common/Status.kt)
 ``` kotlin
-facebookAuth.logOut()
+googleAuth.logOut()
     .observe(this, Observer { status ->
         if (it.success) {
             // The user has been signed out
