@@ -26,8 +26,7 @@ smartLock.requestCredential()
     .observe(this, Observer { credentialRequestResult ->
         if (credentialRequestResult.status.isSuccess) {
             // Do your stuff with the [credentialRequestResult.credential]
-        } 
-        else {
+        } else {
             // Resolve the request result according to the [credentialRequestResult.status]
         }
     })
