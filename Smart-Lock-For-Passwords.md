@@ -18,6 +18,15 @@ smartLock.requestCredentialAndAutoSignIn()
     })
 ```
 
+#### Save credential
+Save the user's [Credential](https://developers.google.com/android/reference/com/google/android/gms/auth/api/credentials/Credential) by calling the `saveCredentials()` method
+``` kotlin
+smartLock.saveCredentials(credential)
+    .observe(this, Observer { status ->
+        // Do your staff
+    })
+```
+
 #### Request credential
 The `requestCredential()` returns the [LiveData](https://developer.android.com/reference/androidx/lifecycle/LiveData.html) object with the [CredentialRequestResult](https://developers.google.com/android/reference/com/google/android/gms/auth/api/credentials/CredentialRequestResult) value type
 
@@ -29,5 +38,14 @@ smartLock.requestCredential()
         } else {
             // Resolve the request result according to the [credentialRequestResult.status]
         }
+    })
+```
+
+#### Delete credential
+Delete the user's [Credential](https://developers.google.com/android/reference/com/google/android/gms/auth/api/credentials/Credential) by calling the `deleteCredentials()` method
+``` kotlin
+smartLock.deleteCredentials(credential)
+    .observe(this, Observer { status ->
+        // Do your staff
     })
 ```
